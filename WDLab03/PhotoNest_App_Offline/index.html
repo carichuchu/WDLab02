@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Photo — Thư viện lưu giữ ảnh cá nhân ngoại tuyến.">
+  <title>My Photo — Thư viện ảnh</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">❖</span>
+        <span>
+          GÓC <b>ẢNH</b>
+          <small>MY PHOTO SPACE</small>
+        </span>
+      </a>
+      <p class="nav-label">KHÔNG GIAN CỦA TÔI</p>
+      <nav aria-label="Điều hướng" class="nav-links">
+        <a class="nav-active" href="#gallery"><span>▣</span> Thư viện ảnh</a>
+        <a href="#collections"><span>▤</span> Bộ sưu tập</a>
+        <a href="#add-photo"><span>+</span> Thêm ảnh</a>
+      </nav>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <div class="breadcrumbs">
+          <span>Góc ảnh cá nhân</span>
+          <span>/</span>
+          <b>Thư viện ảnh</b>
+        </div>
+        <div class="profile">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Sẵn sàng ngoại tuyến</span>
+          <span class="avatar">NT</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="overline">PERSONAL PHOTO ARCHIVE</span>
+            <h1>Lưu giữ những<br><em>khoảnh khắc riêng.</em></h1>
+            <p>Tổng hợp 12 hình ảnh mình muốn lưu giữ lại tại HCMUS</p>
+            <a class="btn btn-primary" href="#add-photo">+ Thêm ảnh mới</a>
+          </div>
+        </section>
+
+        <section aria-label="Tổng quan" class="summary">
+          <div class="summary-item">
+            <span class="summary-icon" aria-hidden="true">12</span>
+            <div>
+              <strong>12</strong>
+              <p>Hình ảnh</p>
+            </div>
+          </div>
+          <div class="summary-item">
+            <span class="summary-icon" aria-hidden="true">04</span>
+            <div>
+              <strong>04</strong>
+              <p>Chủ đề</p>
+            </div>
+          </div>
+          <div class="summary-item">
+            <span class="summary-icon" aria-hidden="true">04</span>
+            <div>
+              <strong>04</strong>
+              <p>Bộ sưu tập</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="gallery">
+          <div class="section-head">
+            <div>
+              <span class="overline">THƯ VIỆN ẢNH</span>
+              <h2>Tất cả hình ảnh <span class="count-badge">12 ảnh</span></h2>
+              <p>Chọn một chủ đề hoặc nhấn vào hình để xem chi tiết.</p>
+            </div>
+            <a class="quiet-action" href="#add-photo">+ Thêm ảnh</a>
+          </div>
+
+          <div class="filter-wrap">
+            <input checked class="filter-input" id="filter-all" name="filter" type="radio">
+            <input class="filter-input" id="filter-XTN" name="filter" type="radio">
+            <input class="filter-input" id="filter-MHX" name="filter" type="radio">
+            <input class="filter-input" id="filter-LCH" name="filter" type="radio">
+            <input class="filter-input" id="filter-LDD" name="filter" type="radio">
+
+            <div aria-label="Lọc theo chủ đề" class="filter-bar" role="group">
+              <label for="filter-all">Tất cả</label>
+              <label for="filter-XTN">Xuân Tình Nguyện</label>
+              <label for="filter-MHX">Mùa Hè Xanh</label>
+              <label for="filter-LCH">Liên chi Hội</label>
+              <label for="filter-LDD">Làng Đu Đủ</label>
+            </div>
+
+            <div class="gallery-grid">
+              <article class="photo-card category-XTN">
+                <a aria-label="Xem ảnh Sơn tường" class="photo-preview" href="#photo-1">
+                  <img alt="Sơn tường" height="600" loading="lazy" src="assets/1.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Sơn tường</h3>
+                    <p>Xuân Tình Nguyện</p>
+                  </div>
+                  <a aria-label="Tải Sơn tường" class="download-link" download="1.jpg" href="assets/1.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-XTN">
+                <a aria-label="Xem ảnh Gian hàng" class="photo-preview" href="#photo-2">
+                  <img alt="Gian hàng" height="600" loading="lazy" src="assets/2.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Gian hàng</h3>
+                    <p>Xuân Tình Nguyện</p>
+                  </div>
+                  <a aria-label="Tải Gian hàng" class="download-link" download="2.jpg" href="assets/2.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-XTN">
+                <a aria-label="Xem ảnh Góc xuân" class="photo-preview" href="#photo-3">
+                  <img alt="Góc xuân" height="600" loading="lazy" src="assets/3.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Góc xuân</h3>
+                    <p>Xuân Tình Nguyện</p>
+                  </div>
+                  <a aria-label="Tải Góc xuân" class="download-link" download="3.jpg" href="assets/3.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-MHX">
+                <a aria-label="Xem ảnh Kỷ yếu Ban Hoạt động" class="photo-preview" href="#photo-4">
+                  <img alt="Kỷ yếu Ban Hoạt động" height="600" loading="lazy" src="assets/4.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Kỷ yếu Ban Hoạt động</h3>
+                    <p>Mùa Hè Xanh</p>
+                  </div>
+                  <a aria-label="Tải Kỷ yếu Ban Hoạt động" class="download-link" download="4.jpg" href="assets/4.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-MHX">
+                <a aria-label="Xem ảnh Lễ ra quân" class="photo-preview" href="#photo-5">
+                  <img alt="Lễ ra quân" height="600" loading="lazy" src="assets/5.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Lễ ra quân</h3>
+                    <p>Mùa Hè Xanh</p>
+                  </div>
+                  <a aria-label="Tải Lễ ra quân" class="download-link" download="5.jpg" href="assets/5.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-MHX">
+                <a aria-label="Xem ảnh Lễ hội quân" class="photo-preview" href="#photo-6">
+                  <img alt="Lễ hội quân" height="600" loading="lazy" src="assets/6.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Lễ hội quân</h3>
+                    <p>Mùa Hè Xanh</p>
+                  </div>
+                  <a aria-label="Tải Lễ hội quân" class="download-link" download="6.jpg" href="assets/6.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LCH">
+                <a aria-label="Xem ảnh Hội nghị Liên chi Hội" class="photo-preview" href="#photo-7">
+                  <img alt="Hội nghị Liên chi Hội" height="600" loading="lazy" src="assets/7.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Hội nghị Liên chi Hội</h3>
+                    <p>Liên chi Hội</p>
+                  </div>
+                  <a aria-label="Tải Hội nghị Liên chi Hội" class="download-link" download="7.jpg" href="assets/7.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LCH">
+                <a aria-label="Xem ảnh Giao ban Giáng sinh" class="photo-preview" href="#photo-8">
+                  <img alt="Giao ban Giáng sinh" height="600" loading="lazy" src="assets/8.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Giao ban Giáng sinh</h3>
+                    <p>Liên chi Hội</p>
+                  </div>
+                  <a aria-label="Tải Giao ban Giáng sinh" class="download-link" download="8.jpg" href="assets/8.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LCH">
+                <a aria-label="Xem ảnh Tuyển quân Khóa 2025" class="photo-preview" href="#photo-9">
+                  <img alt="Tuyển quân Khóa 2025" height="600" loading="lazy" src="assets/9.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Tuyển quân Khóa 2025</h3>
+                    <p>Liên chi Hội</p>
+                  </div>
+                  <a aria-label="Tải Tuyển quân Khóa 2025" class="download-link" download="9.jpg" href="assets/9.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LDD">
+                <a aria-label="Xem ảnh Kỷ niệm 2 năm" class="photo-preview" href="#photo-10">
+                  <img alt="Kỷ niệm 2 năm" height="600" loading="lazy" src="assets/10.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Kỷ niệm 2 năm</h3>
+                    <p>Làng Đu Đủ</p>
+                  </div>
+                  <a aria-label="Tải Kỷ niệm 2 năm" class="download-link" download="10.jpg" href="assets/10.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LDD">
+                <a aria-label="Xem ảnh Vi tích phân 2A" class="photo-preview" href="#photo-11">
+                  <img alt="Vi tích phân 2A" height="600" loading="lazy" src="assets/11.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Vi tích phân 2A</h3>
+                    <p>Làng Đu Đủ</p>
+                  </div>
+                  <a aria-label="Tải Vi tích phân 2A" class="download-link" download="11.jpg" href="assets/11.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+
+              <article class="photo-card category-LDD">
+                <a aria-label="Xem ảnh Giải tích 3A" class="photo-preview" href="#photo-12">
+                  <img alt="Giải tích 3A" height="600" loading="lazy" src="assets/12.jpg" width="800">
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div>
+                    <h3>Giải tích 3A</h3>
+                    <p>Làng Đu Đủ</p>
+                  </div>
+                  <a aria-label="Tải Giải tích 3A" class="download-link" download="12.jpg" href="assets/12.jpg" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Sơn tường" class="modal" id="photo-1">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Sơn tường" src="assets/1.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Sơn tường</h2>
+                <p>Xuân Tình Nguyện · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="1.jpg" href="assets/1.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Gian hàng" class="modal" id="photo-2">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Gian hàng" src="assets/2.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Gian hàng</h2>
+                <p>Xuân Tình Nguyện · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="2.jpg" href="assets/2.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Góc xuân" class="modal" id="photo-3">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Góc xuân" src="assets/3.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Góc xuân</h2>
+                <p>Xuân Tình Nguyện · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="3.jpg" href="assets/3.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Kỷ yếu Ban Hoạt động" class="modal" id="photo-4">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Kỷ yếu Ban Hoạt động" src="assets/4.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Kỷ yếu Ban Hoạt động</h2>
+                <p>Mùa Hè Xanh · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="4.jpg" href="assets/4.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Lễ ra quân" class="modal" id="photo-5">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Lễ ra quân" src="assets/5.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Lễ ra quân</h2>
+                <p>Mùa Hè Xanh · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="5.jpg" href="assets/5.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Lễ hội quân" class="modal" id="photo-6">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Lễ hội quân" src="assets/6.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Lễ hội quân</h2>
+                <p>Mùa Hè Xanh · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="6.jpg" href="assets/6.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Hội nghị Liên chi Hội" class="modal" id="photo-7">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Hội nghị Liên chi Hội" src="assets/7.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Hội nghị Liên chi Hội</h2>
+                <p>Liên chi Hội · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="7.jpg" href="assets/7.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Giao ban Giáng sinh" class="modal" id="photo-8">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Giao ban Giáng sinh" src="assets/8.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Giao ban Giáng sinh</h2>
+                <p>Liên chi Hội · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="8.jpg" href="assets/8.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Tuyển quân Khóa 2025" class="modal" id="photo-9">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Tuyển quân Khóa 2025" src="assets/9.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Tuyển quân Khóa 2025</h2>
+                <p>Liên chi Hội · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="9.jpg" href="assets/9.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Kỷ niệm 2 năm" class="modal" id="photo-10">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Kỷ niệm 2 năm" src="assets/10.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Kỷ niệm 2 năm</h2>
+                <p>Làng Đu Đủ · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="10.jpg" href="assets/10.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Vi tích phân 2A" class="modal" id="photo-11">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Vi tích phân 2A" src="assets/11.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Vi tích phân 2A</h2>
+                <p>Làng Đu Đủ · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="11.jpg" href="assets/11.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Chi tiết Giải tích 3A" class="modal" id="photo-12">
+          <a aria-label="Đóng" class="modal-shade" href="#gallery"></a>
+          <div class="modal-window">
+            <a aria-label="Đóng" class="modal-close" href="#gallery">×</a>
+            <img alt="Giải tích 3A" src="assets/12.jpg">
+            <div class="modal-meta">
+              <div>
+                <span class="overline">CHI TIẾT ẢNH</span>
+                <h2>Giải tích 3A</h2>
+                <p>Làng Đu Đủ · JPG</p>
+              </div>
+              <a class="btn btn-primary" download="12.jpg" href="assets/12.jpg">↓ Tải ảnh</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="collections">
+          <h2>Bộ sưu tập</h2>
+          <div class="collection-grid">
+            <a class="collection-tile" href="#gallery">
+              <span>03 HÌNH ẢNH</span>
+              <h3>Xuân Tình Nguyện</h3>
+              <p>Sơn tường, Gian hàng và Góc xuân</p>
+            </a>
+            <a class="collection-tile" href="#gallery">
+              <span>03 HÌNH ẢNH</span>
+              <h3>Mùa Hè Xanh</h3>
+              <p>Kỷ yếu Ban Hoạt động, Lễ ra quân và Lễ hội quân</p>
+            </a>
+            <a class="collection-tile" href="#gallery">
+              <span>03 HÌNH ẢNH</span>
+              <h3>Liên chi Hội</h3>
+              <p>Hội nghị Liên chi Hội, Giao ban Giáng sinh và Tuyển quân Khóa 2025</p>
+            </a>
+            <a class="collection-tile" href="#gallery">
+              <span>03 HÌNH ẢNH</span>
+              <h3>Làng Đu Đủ</h3>
+              <p>Kỷ niệm 2 năm, Vi tích phân 2A và Giải tích 3A</p>
+            </a>
+          </div>
+        </section>
+
+        <section id="add-photo">
+          <h2>Thêm ảnh mới</h2>
+          <form action="form-result.html" class="photo-form" method="get">
+            <div class="field">
+              <label for="photo-file">Chọn hình ảnh *</label>
+              <input accept="image/*" id="photo-file" name="photo" required type="file">
+            </div>
+            <div class="field">
+              <label for="photo-title">Tên bức ảnh *</label>
+              <input id="photo-title" name="title" required type="text" placeholder="Nhập tên bức ảnh">
+            </div>
+            <div class="field">
+              <label for="photo-date">Ngày chụp</label>
+              <input id="photo-date" name="taken_date" type="date">
+            </div>
+            <div class="field">
+              <label for="photo-topic">Chủ đề *</label>
+              <select id="photo-topic" name="topic" required>
+                <option value="">Chọn chủ đề</option>
+                <option value="XTN">Xuân Tình Nguyện</option>
+                <option value="MHX">Mùa Hè Xanh</option>
+                <option value="LCH">Liên chi Hội</option>
+                <option value="LDD">Làng Đu Đủ</option>
+              </select>
+            </div>
+            <fieldset class="privacy-field">
+              <legend>Chế độ hiển thị</legend>
+              <label><input checked name="visibility" type="radio" value="private"> Cá nhân</label>
+              <label><input name="visibility" type="radio" value="public"> Công khai</label>
+            </fieldset>
+            <div class="field">
+              <label for="photo-note">Ghi chú kỷ niệm</label>
+              <textarea id="photo-note" name="note" rows="3" placeholder="Viết vài dòng mô tả..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-secondary" type="reset">Làm mới</button>
+              <button class="btn btn-primary" type="submit">Gửi thông tin</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
