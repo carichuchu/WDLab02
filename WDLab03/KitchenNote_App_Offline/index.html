@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sổ Tay Bếp Nhà — Ứng dụng quản lý công thức nấu ăn ngoại tuyến bằng HTML5 và CSS.">
+  <title>Sổ Tay Bếp Nhà — Quản lý công thức nấu ăn</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">🍳</span>
+        <span>
+          <strong>Sổ Tay Bếp Nhà</strong>
+          <small>Nấu ngon mỗi ngày, gọn gàng từng công thức</small>
+        </span>
+      </a>
+      <nav aria-label="Điều hướng chính" class="main-nav">
+        <a href="#overview">Tổng quan</a>
+        <a href="#recipes">Công thức</a>
+        <a href="#recipe-details">Chi tiết</a>
+        <a class="nav-cta" href="#add-recipe">Thêm công thức</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section id="overview" aria-labelledby="hero-heading" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">ỨNG DỤNG QUẢN LÝ CÔNG THỨC NẤU ĂN</span>
+        <h1 id="hero-heading">Lưu giữ công thức chuẩn vị cho căn bếp của bạn.</h1>
+        <p class="hero-desc">
+          Dành cho người đi làm, sinh viên và gia đình muốn tra cứu nhanh món chính, canh/súp, ăn vặt và đồ uống
+          ngay cả khi ngoại tuyến, giải quyết tình trạng quên định lượng hoặc lẫn bước chế biến.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recipes">Xem 8 công thức mẫu</a>
+          <a class="btn btn-ghost" href="#add-recipe">Nhập công thức mới</a>
+        </div>
+      </div>
+
+      <aside aria-label="Thống kê nhanh" class="hero-metrics">
+        <div class="metric-box">
+          <strong>08</strong>
+          <span>Công thức mẫu</span>
+        </div>
+        <div class="metric-box">
+          <strong>04</strong>
+          <span>Nhóm món ăn</span>
+        </div>
+        <div class="metric-box">
+          <strong>100%</strong>
+          <span>Chuẩn vị người Việt</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="recipes" aria-labelledby="recipes-heading" class="recipes-section">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">DANH MỤC &amp; BỘ LỌC CSS</span>
+          <h2 id="recipes-heading">Kho công thức nấu ăn</h2>
+          <p>Chuẩn bị đơn giản, dễ dàng nấu ăn</p>
+        </div>
+      </div>
+
+      <div class="filter-container">
+        <input checked class="group-radio" id="grp-all" name="recipe-group" type="radio">
+        <input class="group-radio" id="grp-main" name="recipe-group" type="radio">
+        <input class="group-radio" id="grp-soup" name="recipe-group" type="radio">
+        <input class="group-radio" id="grp-snack" name="recipe-group" type="radio">
+        <input class="group-radio" id="grp-drink" name="recipe-group" type="radio">
+
+        <div aria-label="Lọc theo nhóm món ăn" class="filter-bar" role="group">
+          <label for="grp-all">Tất cả (8)</label>
+          <label for="grp-main">Món chính (2)</label>
+          <label for="grp-soup">Canh &amp; Súp (2)</label>
+          <label for="grp-snack">Ăn vặt &amp; Khai vị (2)</label>
+          <label for="grp-drink">Đồ uống (2)</label>
+        </div>
+
+        <div class="recipe-grid">
+          <article class="recipe-card" data-group="main" id="card-ct-01">
+            <img class="recipe-thumb" src="assets/1.jpg" alt="Hình minh họa Bún Chả Hà Nội Nướng Than" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-01</span>
+                <span class="recipe-badge">Món chính</span>
+              </div>
+              <h3>Bún Chả Hà Nội Nướng Than</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 35 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 3 khẩu phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-01">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="soup" id="card-ct-02">
+            <img class="recipe-thumb" src="assets/2.jpg" alt="Hình minh họa Canh Chua Cá Lóc Bạc Hà" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-02</span>
+                <span class="recipe-badge">Canh &amp; Súp</span>
+              </div>
+              <h3>Canh Chua Cá Lóc Bạc Hà</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 25 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 4 khẩu phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-02">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="snack" id="card-ct-03">
+            <img class="recipe-thumb" src="assets/3.jpg" alt="Hình minh họa Gỏi Cuốn Tôm Thịt Thanh Mát" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-03</span>
+                <span class="recipe-badge">Ăn vặt &amp; Khai vị</span>
+              </div>
+              <h3>Gỏi Cuốn Tôm Thịt Thanh Mát</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 20 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 2 khẩu phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-03">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="drink" id="card-ct-04">
+            <img class="recipe-thumb" src="assets/4.jpg" alt="Hình minh họa Trà Đào Cam Sả Mát Lạnh" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-04</span>
+                <span class="recipe-badge">Đồ uống</span>
+              </div>
+              <h3>Trà Đào Cam Sả Mát Lạnh</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 10 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 2 ly</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-04">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="main" id="card-ct-05">
+            <img class="recipe-thumb" src="assets/5.jpg" alt="Hình minh họa Gà Kho Gừng Nghệ Đậm Đà" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-05</span>
+                <span class="recipe-badge">Món chính</span>
+              </div>
+              <h3>Gà Kho Gừng Nghệ Đậm Đà</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 30 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 3 khẩu phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-05">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="soup" id="card-ct-06">
+            <img class="recipe-thumb" src="assets/6.jpg" alt="Hình minh họa Súp Bí Đỏ Hạt Sen Ấm Nóng" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-06</span>
+                <span class="recipe-badge">Canh &amp; Súp</span>
+              </div>
+              <h3>Súp Bí Đỏ Hạt Sen Ấm Nóng</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 30 phút</li>
+                <li><strong>Độ khó:</strong> Trung bình</li>
+                <li><strong>Khẩu phần:</strong> 3 khẩu phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-06">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="snack" id="card-ct-07">
+            <img class="recipe-thumb" src="assets/7.jpg" alt="Hình minh họa Bánh Mì Chảo Phô Mai Trứng Ốp" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-07</span>
+                <span class="recipe-badge">Ăn vặt &amp; Khai vị</span>
+              </div>
+              <h3>Bánh Mì Chảo Phô Mai Trứng Ốp</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 15 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 2 phần</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-07">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-group="drink" id="card-ct-08">
+            <img class="recipe-thumb" src="assets/8.jpg" alt="Hình minh họa Sinh Tố Bơ Sữa Dừa Mịn Mượt" width="800" height="520" loading="lazy">
+            <div class="recipe-body">
+              <div class="recipe-top">
+                <span class="recipe-code">CT-08</span>
+                <span class="recipe-badge">Đồ uống</span>
+              </div>
+              <h3>Sinh Tố Bơ Sữa Dừa Mịn Mượt</h3>
+              <ul class="recipe-specs">
+                <li><strong>Thời gian:</strong> 8 phút</li>
+                <li><strong>Độ khó:</strong> Dễ</li>
+                <li><strong>Khẩu phần:</strong> 2 ly</li>
+              </ul>
+              <a class="detail-link" href="#detail-ct-08">Xem chi tiết công thức →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="recipe-details" aria-labelledby="details-heading" class="details-section">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">HƯỚNG DẪN CHI TIẾT</span>
+          <h2 id="details-heading">Nguyên liệu &amp; cách làm từng món</h2>
+          <p>Nêm nếm theo khẩu vị mẹ nấu</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card" id="detail-ct-01">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-01 · Món chính</span>
+              <h3>Bún Chả Hà Nội Nướng Than</h3>
+            </div>
+            <span class="recipe-badge">35 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>3 khẩu phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Thịt ba chỉ, thịt nạc vai xay, bún tươi, đu đủ xanh, cà rốt, tỏi, ớt, nước mắm, đường, rau sống.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Ướp thịt với hành tỏi băm, nước mắm, mật ong và tiêu trong 30 phút. Nướng vàng đều trên vỉ, pha nước mắm chua ngọt thanh dịu, ăn kèm bún và rau thơm.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-02">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-02 · Canh &amp; Súp</span>
+              <h3>Canh Chua Cá Lóc Bạc Hà</h3>
+            </div>
+            <span class="recipe-badge">25 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>4 khẩu phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Cá lóc cắt khoanh, bạc hà, cà chua, thơm (dứa), giá đỗ, me chín, ngò gai, rau om.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Nấu nước dùng với thơm và cà chua, cho nước cốt me tạo vị chua dịu. Thả cá lóc chín tới, thêm bạc hà và giá đỗ rồi tắt bếp, rắc rau om và ngò gai.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-03">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-03 · Ăn vặt &amp; Khai vị</span>
+              <h3>Gỏi Cuốn Tôm Thịt Thanh Mát</h3>
+            </div>
+            <span class="recipe-badge">20 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>2 khẩu phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Tôm tươi, thịt ba rọi luộc, bánh tráng, bún lá, xà lách, hẹ, đậu phộng rang, tương xay.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Luộc chín tôm và thịt, thái lát mỏng. Trải bánh tráng, xếp rau, bún, thịt và tôm rồi cuốn chặt tay; dùng kèm nước chấm tương đậu phộng bùi béo.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-04">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-04 · Đồ uống</span>
+              <h3>Trà Đào Cam Sả Mát Lạnh</h3>
+            </div>
+            <span class="recipe-badge">10 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>2 ly</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Trà đen túi lọc, sả cây đập dập, đào ngâm, cam vàng, đường, đá viên.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Ủ trà đen cùng sả đập dập trong 8 phút rồi lọc lấy nước cốt. Thêm nước đường, lát cam, đào miếng và đá lạnh, khuấy đều trước khi thưởng thức.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-05">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-05 · Món chính</span>
+              <h3>Gà Kho Gừng Nghệ Đậm Đà</h3>
+            </div>
+            <span class="recipe-badge">30 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>3 khẩu phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Đùi gà chặt miếng, gừng tươi thái sợi, nghệ tươi giã nhỏ, hành tím, nước mắm, tiêu xay.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Phi thơm hành tím và gừng nghệ, cho gà vào đảo săn. Nêm nước mắm và chút nước lọc, rim lửa nhỏ đến khi nước sánh nhẹ và dậy mùi thơm.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-06">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-06 · Canh &amp; Súp</span>
+              <h3>Súp Bí Đỏ Hạt Sen Ấm Nóng</h3>
+            </div>
+            <span class="recipe-badge">30 phút · Trung bình</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>3 khẩu phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Bí đỏ, hạt sen tươi, hành tây, bơ lạt, nước dùng rau củ, muối hồng, tiêu trắng.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Luộc mềm hạt sen và hấp chín bí đỏ. Xào thơm hành tây với bơ, xay nhuyễn bí đỏ cùng nước dùng rồi đun sôi nhẹ với hạt sen và nêm vừa ăn.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-07">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-07 · Ăn vặt &amp; Khai vị</span>
+              <h3>Bánh Mì Chảo Phô Mai Trứng Ốp</h3>
+            </div>
+            <span class="recipe-badge">15 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>2 phần</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Trứng gà, xúc xích, pate, phô mai bào, hành tây, ngò rí, bánh mì giòn.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Làm nóng chảo gang với bơ, áp chảo xúc xích và hành tây. Đập trứng vào giữa, rắc phô mai và pate, đậy nắp 2 phút cho lòng trắng se lại rồi ăn kèm bánh mì.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="detail-card" id="detail-ct-08">
+          <div class="detail-head">
+            <div>
+              <span class="recipe-code">CT-08 · Đồ uống</span>
+              <h3>Sinh Tố Bơ Sữa Dừa Mịn Mượt</h3>
+            </div>
+            <span class="recipe-badge">8 phút · Dễ</span>
+          </div>
+          <dl class="detail-list">
+            <div>
+              <dt>Khẩu phần</dt>
+              <dd>2 ly</dd>
+            </div>
+            <div>
+              <dt>Nguyên liệu chính</dt>
+              <dd>Bơ sáp chín, sữa đặc, nước cốt dừa, sữa tươi không đường, đá bào.</dd>
+            </div>
+            <div>
+              <dt>Các bước thực hiện</dt>
+              <dd>Lấy phần thịt bơ chín mềm cho vào máy xay cùng sữa đặc, cốt dừa, sữa tươi và đá bào. Xay nhuyễn mượt trong 30 giây và rót ra ly dùng ngay.</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="add-recipe" aria-labelledby="form-heading" class="form-section">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">BIỂU MẪU NHẬP MẪU</span>
+          <h2 id="form-heading">Ghi nhận công thức nấu ăn</h2>
+          <p>
+            Biểu mẫu kiểm tra hợp lệ bằng HTML5 và chuyển sang trang thông báo <strong>“Đã ghi nhận thông tin”</strong>.
+            Phiên bản tĩnh không lưu trữ hoặc thêm bản ghi vào danh sách thật.
+          </p>
+        </div>
+      </div>
+
+      <form action="form-result.html" method="get" class="recipe-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="recipe-code">Mã công thức *</label>
+            <input id="recipe-code" name="code" type="text" required pattern="CT-[0-9]{2,}" placeholder="Ví dụ: CT-09">
+          </div>
+          <div class="field">
+            <label for="recipe-name">Tên món ăn *</label>
+            <input id="recipe-name" name="name" type="text" required minlength="2" maxlength="100" placeholder="Ví dụ: Canh Rau Ngót Thịt Bằm">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="recipe-group">Nhóm món ăn *</label>
+            <select id="recipe-group" name="group" required>
+              <option value="">-- Chọn nhóm món --</option>
+              <option value="main">Món chính</option>
+              <option value="soup">Canh &amp; Súp</option>
+              <option value="snack">Ăn vặt &amp; Khai vị</option>
+              <option value="drink">Đồ uống</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="prep-time">Thời gian chế biến *</label>
+            <input id="prep-time" name="prep_time" type="text" required placeholder="Ví dụ: 20 phút">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="servings">Khẩu phần *</label>
+            <input id="servings" name="servings" type="text" required placeholder="Ví dụ: 3 khẩu phần">
+          </div>
+          <fieldset class="field radio-fieldset">
+            <legend>Mức độ khó *</legend>
+            <label class="inline-option"><input checked name="difficulty" type="radio" value="easy" required> Dễ</label>
+            <label class="inline-option"><input name="difficulty" type="radio" value="medium"> Trung bình</label>
+            <label class="inline-option"><input name="difficulty" type="radio" value="hard"> Khó</label>
+          </fieldset>
+        </div>
+
+        <div class="field">
+          <label for="ingredients-input">Nguyên liệu &amp; định lượng *</label>
+          <textarea id="ingredients-input" name="ingredients" rows="3" required placeholder="Liệt kê nguyên liệu và định lượng..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="steps-input">Các bước chế biến &amp; mẹo bếp</label>
+          <textarea id="steps-input" name="steps" rows="4" placeholder="Ghi lại các bước nấu và lưu ý..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="reset">Xóa ô nhập</button>
+          <button class="btn btn-primary" type="submit">Gửi công thức</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Sổ Tay Bếp Nhà</strong> — Ứng dụng quản lý công thức nấu ăn ngoại tuyến.</p>
+    </div>
+  </footer>
+</body>
+</html>
